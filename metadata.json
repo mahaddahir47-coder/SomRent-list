@@ -1,0 +1,6 @@
+{
+  "name": "SomRent List",
+  "description": "A full-stack, mobile-first public rental listing web app in English and Somali for available houses, apartments, and offices in Somalia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
